@@ -24,7 +24,6 @@ namespace TicketApi.Controllers
         public async Task<IActionResult> GetStatusCounts()
         {
             var counts = await _repo.GetStatusCountsAsync();
-            //return Ok(new { success = true, data = counts });
             return Ok(new
             {
                 success = true,
